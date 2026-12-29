@@ -1,7 +1,7 @@
 ## Hi there, I'm Sahar!👋
-I’m currently working on some machine learning projects; And also trying to learn ML, DL, and basic ICDL. </br>
+Currently working on some machine learning projects; And I'm also trying to learn ML, DL, and basic ICDL. </br>
 I can work with python, sql server, and handle web design projects with php, html & css. </br>
-I’m looking for help with my internship. If you need someone, please let me know!</br>
+Looking for help with my internship. If you need someone, please let me know!</br>
 
 <!--
 **sahar-ce/sahar-ce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
